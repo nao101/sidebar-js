@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StarTech Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="menu-hover-zone" onmouseenter="openNav()">
+            <div class="menu-trigger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        
+        <div class="logo-container">
+            <img src="https://www.startech.com.bd/image/catalog/logo.png" alt="StarTech" class="main-logo">
+        </div>
+        
+        <div class="cart-icon">🛒</div>
+    </div>
+
+    <div id="mySidebar" class="sidebar" onmouseleave="closeNav()">
+        <div class="sidebar-header">
+            <span class="closex" onclick="closeNav()">×</span>
+            <span class="hamburger-icon">☰</span>
+        </div>
+        <ul class="menu-list">
+            <li><a href="#">Desktop <span>+</span></a></li>
+            <li><a href="#">Laptop <span>+</span></a></li>
+            <li><a href="#">Component <span>+</span></a></li>
+            <li><a href="#">Monitor <span>+</span></a></li>
+            <li><a href="#">UPS <span>+</span></a></li>
+            <li><a href="#">Phone <span>+</span></a></li>
+            <li><a href="#">Tablet <span>+</span></a></li>
+            <li><a href="#">Office Equipment <span>+</span></a></li>
+            <li><a href="#">Camera <span>+</span></a></li>
+            <li><a href="#">Security <span>+</span></a></li>
+            <li><a href="#">Networking <span>+</span></a></li>
+            <li><a href="#">Software <span>+</span></a></li>
+            <li><a href="#">Server & Storage <span>+</span></a></li>
+            <li><a href="#">TV <span>+</span></a></li>
+            <li><a href="#">AC <span>+</span></a></li>
+        </ul>
+    </div>
+
+    <div id="overlay" onmouseenter="closeNav()"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
